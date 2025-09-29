@@ -1,0 +1,52 @@
+% In The Name Of God
+%  Ya    Ali   Madad
+% ==================
+
+\thispagestyle{empty}
+
+\begin{center}
+	\includegraphics[scale=1.5]{logo}
+	\mediumGap
+
+	\huge \href{\universityLink}{\universityTitle}
+	\smallGap
+
+	\large (\universitySubTitle)
+	\smallGap
+
+	\Large \href{\departementLink}{\departement}
+	\bigGap
+
+	\Large \reportType
+	\smallGap
+
+	\Large گرایش \field
+	\bigGap
+
+	\large عنوان
+	\smallGap
+	\reportTitle
+	\bigGap
+
+	\large نگارش
+	\smallGap
+	\Large \href{\reportAuthorLink}{\reportAuthor}
+	\bigGap
+
+	\large استاد راهنما
+	\smallGap
+	\Large \instructor
+	\bigGap
+
+	\isDefined {\examinerFirst} {
+		\large داوران
+		\smallGap
+		\Large \examinerFirst	
+		\isDefined {\examinerSecond} {
+			\smallGap
+			\Large \examinerSecond
+		} {}
+		\bigGap
+	} {}
+	\normalsize \reportDate
+\end{center}

@@ -1,0 +1,15 @@
+% In The Name Of God
+%  Ya    Ali   Madad
+% ==================
+
+\newcommand {\isDefined} [3] {
+	\ifdefined #1
+		\setbox0=\hbox{#1\unskip}\ifdim\wd0=0pt
+			#3
+		\else
+			#2
+		\fi
+	\else
+		#3
+	\fi
+}

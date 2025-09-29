@@ -1,0 +1,52 @@
+% In The Name Of God
+%  Ya    Ali   Madad
+% ==================
+
+\thispagestyle{empty}
+
+\begin{center}
+	\includegraphics[scale=1.5]{logo}
+	\mediumGap
+
+	\huge \href{\universityLink}{\universityTitleLatin}
+	\smallGap
+
+	\large (\universitySubTitleLatin)
+	\smallGap
+
+	\Large \href{\departementLink}{\departementLatin}
+	\bigGap
+
+	\Large \reportTypeLatin
+	\smallGap
+
+	\Large \fieldLatin Field
+	\bigGap
+
+	\large Title
+	\smallGap
+	\reportTitleLatin
+	\bigGap
+
+	\large By
+	\smallGap
+	\Large \href{\reportAuthorLink}{\reportAuthorLatin}
+	\bigGap
+
+	\large Supervisor
+	\smallGap
+	\Large \instructorLatin
+	\bigGap
+
+	\isDefined {\examinerFirstLatin} {
+		\large Jury
+		\smallGap
+		\Large \examinerFirstLatin
+		\isDefined {\examinerSecondLatin} {
+			\smallGap
+			\Large \examinerSecondLatin
+		} {}
+		\bigGap
+	} {}
+	\normalsize \reportDateLatin
+\end{center}
